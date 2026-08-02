@@ -1,4 +1,4 @@
-# Inherit mini common Lineage stuff
-$(call inherit-product, vendor/lineage/config/common_mobile.mk)
+# Inherit mini common Aether stuff
+$(call inherit-product, vendor/aether/config/common_mobile.mk)
 
 PRODUCT_SIZE := mini
