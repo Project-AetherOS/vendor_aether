@@ -27,7 +27,7 @@ import (
 )
 
 func init() {
-	android.RegisterModuleType("lineage_generator", GeneratorFactory)
+	android.RegisterModuleType("aether_generator", GeneratorFactory)
 }
 
 var String = proptools.String
@@ -203,7 +203,7 @@ func (g *Module) GenerateAndroidBuildActions(ctx android.ModuleContext) {
 	if depRoot == "" {
 		depRoot = ctx.ModuleDir()
 	} else {
-		depRoot = lineageExpandVariables(ctx, depRoot)
+		depRoot = aetherExpandVariables(ctx, depRoot)
 	}
 
 	// Glob dep_files property
